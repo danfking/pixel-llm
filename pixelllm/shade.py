@@ -10,7 +10,7 @@ Applies pixel-art-style lighting to flat model output:
 Works on palette indices (0-63). Outputs shaded palette indices, staying
 within the 64-color palette — no RGB interpolation needed.
 
-Usable from Python (showcase scripts) and portable to JS (browser viewer).
+Usable from Python (showcase scripts).
 """
 
 import json

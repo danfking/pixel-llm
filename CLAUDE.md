@@ -18,9 +18,6 @@ python -m pixelllm.train --synthetic --epochs 5 --device cpu
 
 # Generate sprites (needs a trained checkpoint)
 python -m pixelllm.generate
-
-# Run the web viewer
-cd viewer && npm install && npx vite
 ```
 
 ## Architecture
@@ -31,7 +28,6 @@ cd viewer && npm install && npx vite
 - **Training**: `pixelllm/train.py` — AdamW + cosine LR + resumable checkpoints
 - **Generation**: `pixelllm/generate.py` — KV-cache inference, breeding, sprite codes
 - **Shading**: `pixelllm/shade.py` — Post-process lighting (AO, directional, edge)
-- **Export**: `pixelllm/export_onnx.py` — ONNX export for web deployment
 
 ## Token Vocabulary (80 tokens)
 

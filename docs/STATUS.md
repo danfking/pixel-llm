@@ -3,7 +3,7 @@
 ## Current State: 32x32 Training Complete
 
 The 32x32 PixelLLM v2 model has completed 50 epochs of training on 50K synthetic
-reef sprites. Ready for ONNX export and viewer integration.
+reef sprites. Training complete.
 
 ## Model Versions
 
@@ -77,7 +77,6 @@ model/
     dataset.py       # SpriteDataset + SyntheticSpriteDataset
     train.py         # Training loop (resumable, grad accum, step checkpoints)
     generate.py      # Inference (KV-cache), breeding, creature codes
-    export_onnx.py   # ONNX export for web deployment
     source_images.py # Source image processing utilities
   eval/
     visualize.py     # PIL image grid + ASCII display
@@ -88,13 +87,10 @@ model/
     processed/       # (gitignored) synthetic_sprites.bin
   checkpoints/       # 32x32 model checkpoints (latest.pt, best_model.pt, epoch checkpoints)
   checkpoints-16x16/ # Archived 16x16 model (best_model.pt at epoch 82)
-  post-train-32x32.sh # ONNX export + sample generation after training
-requirements.txt     # torch, numpy, onnx, onnxruntime, Pillow
+requirements.txt     # torch, numpy, Pillow
 ```
 
 ## Next Steps
 
-1. **ONNX export** — `bash post-train-32x32.sh` (exports best_model.pt to ONNX + generates sample sprites)
-2. **Verify in viewer** — sprite-sheet.html + main viewer + evolve mode
-3. **Collect real sprite data** for higher quality training
-4. **Evaluate sample quality** — check coral generation (was broken in v1), all 4 categories across 3 zones
+1. **Collect real sprite data** for higher quality training
+2. **Evaluate sample quality** — check coral generation (was broken in v1), all 4 categories across 3 zones

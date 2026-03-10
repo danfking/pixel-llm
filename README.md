@@ -10,8 +10,6 @@ PixelLLM generates sprites pixel-by-pixel using a causal transformer decoder, co
 - **Conditional generation** via zone (0-5) and category (0-5) tokens
 - **Sprite breeding** — crossover two parent sprites through partial completion
 - **Post-process shading** — directional lighting, AO, edge darkening
-- **ONNX export** for browser deployment via ONNX Runtime Web
-- **Web viewer** — Three.js-based 3D sprite viewer with ONNX inference
 - **Resumable training** with mid-epoch checkpointing
 
 ## Installation
@@ -31,9 +29,6 @@ python -m pixelllm.train --data-dir data/processed --epochs 50 --fp16 --device c
 
 # Generate sprites
 python -m pixelllm.generate
-
-# Export to ONNX
-python -m pixelllm.export_onnx checkpoints/best_model.pt
 
 # Evaluate quality
 python eval/metrics.py checkpoints/best_model.pt
@@ -70,14 +65,6 @@ Token Embedding (80 → 192) → 2D Positional Encoding → 6× Transformer Bloc
 Each transformer block: Pre-LayerNorm → Causal Self-Attention (6 heads) → Pre-LayerNorm → FFN (768)
 
 Weight tying between token embedding and output head.
-
-## Web Viewer
-
-```bash
-cd viewer
-npm install
-npx vite
-```
 
 ## License
 
