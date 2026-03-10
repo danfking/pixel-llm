@@ -1,0 +1,45 @@
+{
+  "master_palette": {
+    "description": "64-color pixel art palette. Index 0 = transparent/background.",
+    "colors": [
+      "#000000",
+      "#8B4513", "#A0522D", "#FF69B4", "#FFB6C1", "#FFDAB9", "#FFE4C4",
+      "#FF1493", "#FF00FF", "#FA8072", "#FF7F50", "#FF1493", "#BC8F8F",
+      "#FF8C00", "#FFA500", "#4169E1", "#1E90FF", "#20B2AA", "#008B8B",
+      "#FFD700", "#FFFF00", "#00BFFF", "#00FF7F",
+      "#006994", "#0077BE", "#008080", "#40E0D0", "#00CED1", "#00FFFF",
+      "#98FB98", "#FFFFFF", "#87CEEB", "#87CEFA",
+      "#800080", "#9370DB", "#FF6EC7", "#DA70D6", "#1C1C1C", "#2F4F4F",
+      "#CD5C5C", "#DDA0DD",
+      "#708090", "#A9A9A9", "#C0C0C0", "#556B2F", "#3B3B3B", "#5F9EA0",
+      "#778899",
+      "#C2B280", "#D2B48C", "#228B22", "#6B8E23", "#696969", "#808080",
+      "#FFFACD", "#BC8F8F",
+      "#E0FFFF", "#F0E68C", "#DB7093", "#B0E0E6", "#FFC0CB", "#7FFFD4",
+      "#F5DEB3"
+    ]
+  },
+  "zones": {
+    "zone_0": {
+      "name": "Zone 0",
+      "palette_indices": [0, 1, 2, 3, 4, 5, 6, 9, 10, 13, 14, 19, 20, 30, 35, 60],
+      "description": "Vivid warm colors"
+    },
+    "zone_1": {
+      "name": "Zone 1",
+      "palette_indices": [0, 7, 8, 15, 16, 17, 18, 23, 24, 25, 26, 33, 34, 41, 42, 46],
+      "description": "Cooler but vibrant"
+    },
+    "zone_2": {
+      "name": "Zone 2",
+      "palette_indices": [0, 21, 23, 24, 27, 28, 31, 32, 37, 38, 41, 44, 45, 46, 47, 52],
+      "description": "Dark tinted"
+    }
+  },
+  "categories": [
+    {"id": 0, "name": "Category 0", "description": "First sprite category"},
+    {"id": 1, "name": "Category 1", "description": "Second sprite category"},
+    {"id": 2, "name": "Category 2", "description": "Third sprite category"},
+    {"id": 3, "name": "Category 3", "description": "Fourth sprite category"}
+  ]
+}

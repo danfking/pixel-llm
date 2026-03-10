@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Training data
+data/raw/
+data/processed/
+
+# Checkpoints (large model files)
+checkpoints/*.pt
+checkpoints/*.onnx
+checkpoints/samples/
+
+# Viewer
+viewer/node_modules/
+viewer/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+venv/
