@@ -58,7 +58,16 @@ This is O(n) per sprite instead of O(n²).
 - **LR Schedule**: Linear warmup (1000 steps) → cosine decay to 10% of peak
 - **Mixed precision**: FP16 on CUDA
 - **Gradient accumulation**: Configurable (effective batch = physical × accum_steps)
-- **Checkpointing**: Atomic saves, mid-epoch resume, rolling cleanup
+- **Checkpointing**: Atomic saves, mid-epoch resume (checkpoint format v2), rolling cleanup
+- **Best run settings**: batch_size=32, grad_accum=2, fp16, ~50 epochs on a single RTX 4080 SUPER (about 30 hours)
+
+## Configuration constants
+
+Centralised in `pixelllm/config.py`:
+
+- `SPRITE_SIZE = 32`, `NUM_PIXELS = 1024`
+- `VOCAB_SIZE = 80`, `MAX_SEQ_LEN = 1028`
+- `D_MODEL = 192`, `N_HEADS = 6`, `N_LAYERS = 6`
 
 ## Generation
 
