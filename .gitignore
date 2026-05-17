@@ -9,6 +9,7 @@ build/
 # Training data
 data/raw/
 data/processed/
+data/corpus_build/
 
 # Checkpoints (large model files)
 checkpoints/*.pt
